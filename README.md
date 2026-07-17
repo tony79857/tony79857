@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**tony79857/tony79857** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a cybersecurity enthusiast focused on offensive security, penetration testing, and security automation.
 
-Here are some ideas to get you started:
+## 🔐 Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Web Application Security
+* Penetration Testing
+* Active Directory Security
+* Vulnerability Research
+* Security Automation
+* Python & Go Development
+
+## 🛠️ Tech Stack
+
+* Python
+* Go
+* Linux
+* Docker
+* SQL
+* Git
+
+## 🌱 Currently Learning
+
+* Red Team Operations
+* Detection Engineering
+* Active Directory Security
+* Cloud Security
+* Secure Software Development
+
+## 📌 What I'm Working On
+
+* Security automation tools
+* Vulnerability validation scripts
+* Security research and lab environments
+* Learning modern offensive security techniques
